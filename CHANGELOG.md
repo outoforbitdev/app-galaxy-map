@@ -1,3 +1,8 @@
+## Unreleased
+
+### Dependencies
+- Updated .NET packages to 10.0.15.
+
 ## 1.5.0 (2025-10-17)
 
 ### Features
