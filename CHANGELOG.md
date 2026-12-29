@@ -2,6 +2,7 @@
 
 ### Dependencies
 - Updated .NET packages to 10.0.15.
+- Updated the .NET base images to SDK 10.0.405 and ASP.NET Core runtime 10.0.16.
 
 ## 1.5.0 (2025-10-17)
 
