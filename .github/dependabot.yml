@@ -17,6 +17,10 @@ updates:
       - "effort: 1"
   - package-ecosystem: "docker" # See documentation for possible values
     directory: "/" # Location of Dockerfile
+    ignore:
+      # .NET major upgrades are done by hand, see issue #506.
+      - dependency-name: "dotnet/*"
+        update-types: ["version-update:semver-major"]
     schedule:
       interval: "weekly"
       day: "monday"
@@ -27,6 +31,10 @@ updates:
       - "effort: 1"
   - package-ecosystem: "docker" # See documentation for possible values
     directory: "/.local" # Location of Dockerfile
+    ignore:
+      # .NET major upgrades are done by hand, see issue #506.
+      - dependency-name: "dotnet/*"
+        update-types: ["version-update:semver-major"]
     schedule:
       interval: "weekly"
       day: "monday"
