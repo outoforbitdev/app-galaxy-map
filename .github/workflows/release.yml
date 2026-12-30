@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: write
     # yamllint disable-line rule:line-length
-    uses: outoforbitdev/reusable-workflows-library/.github/workflows/detect-new-changelog-version.yml@0c6928b48fe4d200c90a4ecda66cde4bf4d7c544 # v1.5.3
+    uses: outoforbitdev/reusable-workflows-library/.github/workflows/detect-new-changelog-version.yml@6c9c5256d48f047cfcbebe89f183cbcd520e1ca9 # v1.5.4
 
   build-image:
     needs: detect
